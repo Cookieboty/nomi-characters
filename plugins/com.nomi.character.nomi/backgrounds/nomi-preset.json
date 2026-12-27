@@ -1,0 +1,21 @@
+{
+  "id": "nomi-character-preset",
+  "name": {
+    "zh": "Nomi·诺米 暖橙插画",
+    "en": "Nomi Warm Sunset"
+  },
+  "scope": "character",
+  "targetId": "nomi",
+  "layers": [
+    {
+      "id": "nomi-bg-image",
+      "type": "image",
+      "enabled": true,
+      "opacity": 1,
+      "blendMode": "normal",
+      "src": "backgrounds/nomi-preset.jpg",
+      "fit": "cover",
+      "blur": 0
+    }
+  ]
+}

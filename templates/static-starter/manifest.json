@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "com.example.character.static",
+  "version": "1.0.0",
+  "name": {
+    "zh": "静态立绘角色模板（入门）",
+    "en": "Static Character Starter Template"
+  },
+  "description": {
+    "zh": "只需替换一张透明底 PNG/WebP/SVG 立绘与 persona.json，5 分钟制作自己的桌面角色。",
+    "en": "Replace one transparent PNG/WebP/SVG image and persona.json to create your own desktop character."
+  },
+  "author": "Your Name",
+  "contributes": {
+    "characters": [
+      "character"
+    ]
+  }
+}

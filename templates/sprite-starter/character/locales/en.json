@@ -1,0 +1,11 @@
+{
+  "persona": {
+    "displayName": "Sample Character",
+    "shortName": "Sample",
+    "pronoun": "it",
+    "systemPromptIdentity": "You are a custom AI character on the user desktop."
+  },
+  "lines": {
+    "greet-hello": "Hello!"
+  }
+}

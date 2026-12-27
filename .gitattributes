@@ -1,0 +1,15 @@
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.py text eol=lf
+*.xml text eol=lf
+*.rml text eol=lf
+*.svg text eol=lf
+*.nomiplugin binary
+*.riv binary
+*.zip binary
+*.mp3 binary
+*.webp binary
+*.png binary
+*.jpg binary

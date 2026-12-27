@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "my-sprite-character",
+  "contractVersion": 1,
+  "version": "1.0.0",
+  "credits": {
+    "author": "Your Name",
+    "license": "CC-BY-4.0",
+    "source": "https://example.com"
+  },
+  "assets": {
+    "mode": "sprite",
+    "sprite": "sprite"
+  },
+  "defaults": {
+    "primaryLocale": "zh",
+    "voiceHint": "xiaoxiao",
+    "voiceRate": 0.92,
+    "voicePitch": 1.05
+  }
+}

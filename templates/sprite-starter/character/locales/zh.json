@@ -1,0 +1,10 @@
+{
+  "persona": {
+    "displayName": "示例角色",
+    "shortName": "示例",
+    "pronoun": "它"
+  },
+  "lines": {
+    "greet-hello": "你好呀！"
+  }
+}

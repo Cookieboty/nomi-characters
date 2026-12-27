@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "com.example.character.sprite",
+  "version": "1.0.0",
+  "name": {
+    "zh": "分层立绘角色模板（进阶）",
+    "en": "Sprite Character Starter Template"
+  },
+  "description": {
+    "zh": "含 sprite/manifest.json 骨架分层示例与语义 mapping.json 映射表。",
+    "en": "Includes sprite/manifest.json layer rig skeleton and semantic mapping.json."
+  },
+  "author": "Your Name",
+  "contributes": {
+    "characters": [
+      "character"
+    ]
+  }
+}

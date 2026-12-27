@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "my-rive-character",
+  "contractVersion": 1,
+  "version": "1.0.0",
+  "credits": {
+    "author": "Your Name",
+    "license": "CC-BY-4.0",
+    "source": "https://example.com"
+  },
+  "assets": {
+    "mode": "rive",
+    "rive": "rive/character.riv",
+    "static": "static/character.webp",
+    "voice": "voice"
+  },
+  "defaults": {
+    "primaryLocale": "zh",
+    "voiceHint": "xiaoxiao",
+    "voiceRate": 0.92,
+    "voicePitch": 1.05
+  }
+}

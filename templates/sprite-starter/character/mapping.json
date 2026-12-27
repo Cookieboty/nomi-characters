@@ -1,0 +1,14 @@
+{
+  "emotions": {
+    "neutral": "neutral",
+    "happy": "happy"
+  },
+  "activities": {
+    "thinking": "think",
+    "toolRunning": "work"
+  },
+  "gestures": {
+    "wave": "wave",
+    "nod": "nod"
+  }
+}

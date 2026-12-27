@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "com.example.character.rive",
+  "version": "1.0.0",
+  "name": {
+    "zh": "Rive 动画角色模板（专业）",
+    "en": "Rive Character Starter Template"
+  },
+  "description": {
+    "zh": "含 Rive 状态机输入契约说明、低功耗 static 回退槽位、语音清单模板与配套背景示例。",
+    "en": "Includes Rive state machine contract notes, static fallback slot, voice manifest template, and background example."
+  },
+  "author": "Your Name",
+  "contributes": {
+    "characters": [
+      "character"
+    ]
+  }
+}

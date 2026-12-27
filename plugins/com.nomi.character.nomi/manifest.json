@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "com.nomi.character.nomi",
+  "version": "1.0.0",
+  "name": {
+    "zh": "Nomi·诺米",
+    "en": "Nomi"
+  },
+  "description": {
+    "zh": "官方默认 2D 桌面角色（含低功耗静态立绘、Rive 全动作动画、中文提示语音与配套主题背景）",
+    "en": "Official 2D desktop character with static art, Rive animations, Chinese voice clips, and matching background"
+  },
+  "author": "Cookieboty",
+  "minNomiVersion": "2.6.10",
+  "contributes": {
+    "characters": [
+      "character"
+    ],
+    "backgrounds": [
+      "backgrounds/nomi-preset.json"
+    ]
+  }
+}
