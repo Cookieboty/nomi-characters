@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "id": "com.example.character.static",
+  "id": "template.character.static",
   "version": "1.0.0",
   "name": {
     "zh": "静态立绘角色模板（入门）",
-    "en": "Static Character Starter Template"
+    "en": "Static Art Character Template (Starter)"
   },
   "description": {
     "zh": "只需替换一张透明底 PNG/WebP/SVG 立绘与 persona.json，5 分钟制作自己的桌面角色。",
@@ -15,5 +15,6 @@
     "characters": [
       "character"
     ]
-  }
+  },
+  "license": "CC0-1.0"
 }

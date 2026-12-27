@@ -2,14 +2,11 @@
 
 Official standalone repository for Nomi desktop character plugins and starter templates.
 
-## Layout
+## Zero-Conflict PR Layout
 
-- `plugins/com.nomi.character.nomi/` — Official self-contained Nomi·诺米 character plugin (static SVG + Rive + Chinese voice clips + matching background).
+- `plugins/<id>/` — One directory per character plugin (no `dist/` committed in Git; CI builds & publishes automatically).
+- `templates/` — Three runnable starter templates (`static`, `sprite`, `rive`).
 - `sources/rive-nomi-complete/` — Rive source rig and artwork layers.
-- `templates/` — Three starter character templates (`static`, `sprite`, `rive`).
-- `scripts/gen-voice.py` — Voice clip generation script.
-- `dist/` — Ready-to-publish `catalog.json`, `com.nomi.character.nomi.nomiplugin`, preview image, and template zip archives.
+- `scripts/` — Zero-dependency `init.mjs`, `validate.mjs`, `pack.mjs`, `build-catalog.mjs`, and `gen-voice.py`.
 
-## Release
-
-Push this directory to `https://github.com/Cookieboty/nomi-characters` and run the `publish-catalog` workflow (or upload `dist/*` to the `catalog` release).
+See [CONTRIBUTING.md](./CONTRIBUTING.md) to submit your own character via PR!

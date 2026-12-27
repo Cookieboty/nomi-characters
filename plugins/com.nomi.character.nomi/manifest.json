@@ -19,5 +19,6 @@
     "backgrounds": [
       "backgrounds/nomi-preset.json"
     ]
-  }
+  },
+  "license": "CC-BY-4.0"
 }
